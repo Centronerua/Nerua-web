@@ -5,7 +5,7 @@
 window.SEMANAS = [
   {
     n: 1, icon: 'breath',
-    pal: ['#FF5E7E', '#FFB347', '#FFE066', '#7B2CBF'],
+    pal: ['#2A9D8F', '#E9C46A', '#F4A261', '#1D5C55'],
     titulo: 'Come en calma',
     sub: 'La digestión empieza antes del primer bocado: en tu sistema nervioso.',
     tips: [
@@ -19,7 +19,7 @@ window.SEMANAS = [
   },
   {
     n: 2, icon: 'clock',
-    pal: ['#00B4D8', '#7CF0BD', '#FFD60A', '#3A0CA3'],
+    pal: ['#43AA8B', '#90BE6D', '#F9C74F', '#1F5E4C'],
     titulo: 'Tu intestino también descansa',
     sub: 'Entre comidas, tu intestino hace su «limpieza» natural. Dale tiempo.',
     tips: [
@@ -33,7 +33,7 @@ window.SEMANAS = [
   },
   {
     n: 3, icon: 'walk',
-    pal: ['#FF6B35', '#F7C59F', '#2EC4B6', '#9D0208'],
+    pal: ['#F3722C', '#F9C74F', '#90BE6D', '#8C3B14'],
     titulo: 'Muévete después de comer',
     sub: 'No hace falta un gimnasio: unos minutos de movimiento tras las comidas ya suman.',
     tips: [
@@ -47,7 +47,7 @@ window.SEMANAS = [
   },
   {
     n: 4, icon: 'rainbow',
-    pal: ['#E63946', '#FFBE0B', '#06D6A0', '#8338EC'],
+    pal: ['#E76F51', '#F4A261', '#2A9D8F', '#264653'],
     titulo: 'Pon colores en tu plato',
     sub: 'Tu microbiota disfruta de la variedad: distintos vegetales alimentan a distintas bacterias.',
     tips: [
@@ -61,7 +61,7 @@ window.SEMANAS = [
   },
   {
     n: 5, icon: 'moon',
-    pal: ['#F72585', '#4CC9F0', '#FFD166', '#5A189A'],
+    pal: ['#5E9CA0', '#A8DADC', '#F1C27D', '#1D3557'],
     titulo: 'Duerme para tu intestino',
     sub: 'El sueño y la microbiota se hablan: dormir mal se asocia a una microbiota menos diversa.',
     tips: [
@@ -75,7 +75,7 @@ window.SEMANAS = [
   },
   {
     n: 6, icon: 'strength',
-    pal: ['#FF006E', '#FB5607', '#FFBE0B', '#3A0CA3'],
+    pal: ['#52B788', '#F4A261', '#E9C46A', '#1B4332'],
     titulo: 'Fuerte por dentro y por fuera',
     sub: 'El músculo y el movimiento también cuidan tu digestión y tu energía.',
     tips: [
@@ -89,7 +89,7 @@ window.SEMANAS = [
   },
   {
     n: 7, icon: 'jar',
-    pal: ['#F15BB5', '#00BBF9', '#FEE440', '#9B5DE5'],
+    pal: ['#81B29A', '#F2CC8F', '#E07A5F', '#3D405B'],
     titulo: 'Fermentados, con cabeza',
     sub: 'Los alimentos fermentados pueden aumentar la diversidad de tu microbiota. La clave: tu tolerancia.',
     tips: [
@@ -103,7 +103,7 @@ window.SEMANAS = [
   },
   {
     n: 8, icon: 'heart',
-    pal: ['#FF4D6D', '#FF8FA3', '#C9F2C7', '#6A4C93'],
+    pal: ['#E07A5F', '#F2CC8F', '#81B29A', '#6D2E1F'],
     titulo: 'Escucha tus señales',
     sub: 'Tu cuerpo te habla todo el tiempo: hambre, saciedad, cansancio, malestar. Aprender a escucharlo es un hábito.',
     tips: [
@@ -117,7 +117,7 @@ window.SEMANAS = [
   },
   {
     n: 9, icon: 'drop',
-    pal: ['#0096C7', '#48CAE4', '#FFB703', '#023E8A'],
+    pal: ['#0096C7', '#90E0EF', '#99D98C', '#023E8A'],
     titulo: 'Agua y fibra, en equipo',
     sub: 'La fibra necesita agua para hacer bien su trabajo en el intestino.',
     tips: [
@@ -145,7 +145,7 @@ window.SEMANAS = [
   },
   {
     n: 11, icon: 'search',
-    pal: ['#FF7B00', '#FFD000', '#FF0A54', '#7209B7'],
+    pal: ['#FB8B24', '#FFD166', '#06A77D', '#5C3317'],
     titulo: 'Conoce tu digestión',
     sub: 'Cada intestino es distinto. Observar te ayuda a conocer el tuyo.',
     tips: [
@@ -159,7 +159,7 @@ window.SEMANAS = [
   },
   {
     n: 12, icon: 'star',
-    pal: ['#FFBE0B', '#FF006E', '#3A86FF', '#5A189A'],
+    pal: ['#FFB703', '#FB8500', '#8AC926', '#335C3A'],
     titulo: 'Celebra tu camino',
     sub: 'Doce semanas de pequeños hábitos. Es momento de mirar atrás y ver todo lo que has hecho.',
     tips: [
