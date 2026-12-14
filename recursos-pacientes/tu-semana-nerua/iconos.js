@@ -107,6 +107,15 @@
       <circle cx="180" cy="270" r="14" fill="${d}" ${S}/>
       <path d="M58 220 q 16 -10 32 0 M270 220 q 16 -10 32 0 M62 250 q 14 -8 28 0" ${S} fill="none" stroke="${c}"/>`),
 
+    search: ([a, b, c, d]) => base(`
+      <circle cx="160" cy="160" r="82" fill="${b}" ${S}/>
+      <circle cx="160" cy="160" r="58" fill="#fff" ${S}/>
+      <path d="M220 220 L 282 282" stroke="${ink}" stroke-width="30" stroke-linecap="round"/>
+      <path d="M220 220 L 282 282" stroke="${d}" stroke-width="16" stroke-linecap="round"/>
+      <path d="M128 160 c 10 -24 30 -24 40 0 s 30 24 40 0" fill="none" stroke="${a}" stroke-width="9" stroke-linecap="round"/>
+      <path d="M128 140 c 8 -14 20 -18 30 -16" stroke="${c}" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <circle cx="285" cy="90" r="16" fill="${a}" ${S}/><circle cx="70" cy="270" r="12" fill="${c}" ${S}/>`),
+
     star: ([a, b, c, d]) => base(`
       <path d="M180 62 l 34 72 78 10 -58 54 15 78 -69 -38 -69 38 15 -78 -58 -54 78 -10 z" fill="${a}" ${S}/>
       <path d="M150 190 q 30 24 60 0" ${S} fill="none"/>
